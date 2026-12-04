@@ -1,20 +1,8 @@
- Hi there 👋
+### Hi there 👋, I'm Narayan Sharma
 
-I'm Narayan Sharma — a B.Sc. Data Science student passionate about turning data into meaningful insights.
-I work with **SQL** and am currently strengthening my skills in **Data Structures & Algorithms**.
-I'm also learning **Python** and **R** for data analysis and data cleaning.
-I have a strong interest in **Finance** and love exploring how data can drive smarter decisions — always open to learning and collaborating!
-<!--
-**narayansharma272007-collab/narayansharma272007-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **B.Sc. Data Science Student** passionate about transforming raw data into clear, actionable business and financial insights.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 **Currently Learning:** SQL, Python, Power BI, Data Cleaning & Visualization
+- 💹 **Domain Interest:** Finance, Market Analysis & Data-Driven Decision Making
+- 🤝 **Open to:** Learning opportunities, beginner analytics projects, and collaborations
+  
